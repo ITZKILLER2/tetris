@@ -1,0 +1,9 @@
+{
+  "name": "tetris",
+  "version": "1.0.0",
+  "description": "Tetris game with Node.js high-score server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
